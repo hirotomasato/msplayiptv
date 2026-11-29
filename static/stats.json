@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-28T22:44:52.359025+00:00",
-  "total_channels": 1492,
+  "generated_at": "2026-11-29T23:03:28.856957+00:00",
+  "total_channels": 1494,
   "categories": {
-    "News": 370,
-    "General": 904,
+    "News": 358,
+    "General": 916,
     "Kids": 14,
-    "Music": 83,
+    "Music": 85,
     "Sports": 81,
-    "Movies": 28,
+    "Movies": 29,
     "Entertainment": 4,
-    "Documentary": 8
+    "Documentary": 7
   },
   "sources": [
     "Free-TV"
