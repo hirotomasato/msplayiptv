@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-03T18:43:01.550225+00:00",
-  "total_channels": 1510,
+  "generated_at": "2026-12-04T23:46:22.198370+00:00",
+  "total_channels": 1496,
   "categories": {
-    "General": 920,
-    "News": 373,
+    "News": 364,
+    "General": 914,
+    "Music": 86,
     "Kids": 14,
-    "Music": 85,
-    "Movies": 30,
+    "Sports": 77,
     "Entertainment": 4,
-    "Sports": 76,
+    "Movies": 29,
     "Documentary": 8
   },
   "sources": [
