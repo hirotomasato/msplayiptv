@@ -1,6 +1,6 @@
 # MSPlay IPTV
 
-![Channels](https://img.shields.io/badge/Channels-1,400-brightgreen): Automatic scraping and validation
+![Channels](https://img.shields.io/badge/Channels-1,406-brightgreen): Automatic scraping and validation
 - **⚡ Real-time**: GitHub Actions updates all playlists
 - **🔄 Always Fresh**: Latest channels automatically added/removed
 - **✅ Validated**: Only working channels included
@@ -56,12 +56,23 @@ Simply copy any URL above and paste it into your IPTV player:
 
 | Metric | Value |
 |--------|-------|
-| 📺 Total Channels | 1,400 |
+| 📺 Total Channels | 1,406 |
 | 🏷️ Categories | 8 |
 | 🌍 Sources | 1 |
-| 🕐 Last Updated | 2026-12-29 00:56:36 |
+| 🕐 Last Updated | 2026-12-29 22:41:48 |
 
 ### 📁 Categories
+
+| Category | Channels |
+|----------|----------|
+| Documentary | 2 |
+| Entertainment | 3 |
+| General | 845 |
+| Kids | 12 |
+| Movies | 20 |
+| Music | 83 |
+| News | 371 |
+| Sports | 70 |### 📁 Categories
 
 | Category | Channels |
 |----------|----------|
